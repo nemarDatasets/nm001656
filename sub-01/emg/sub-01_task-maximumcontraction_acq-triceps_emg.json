@@ -1,0 +1,27 @@
+{
+  "TaskName": "maximumcontraction",
+  "TaskDescription": "Raw sEMG signals during the triceps maximal voluntary isometric contractions (MVICs).",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Bagnoli-16 Main Amplifier and Conditioning Unit",
+  "EMGChannelCount": 2,
+  "EMGReference": "Bipolar",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Two parallel-bar electrodes over the right-arm Biceps Brachii and Triceps Brachii muscles, placed following SENIAM recommendations as described by Lobo-Prat et al. (2017).",
+  "HardwareFilters": {
+    "Bandpass": {
+      "LowCutoffHz": 20.0,
+      "HighCutoffHz": 450.0
+    }
+  },
+  "SoftwareFilters": {
+    "OnlineHighpass": {
+      "CutoffHz": 20.0,
+      "FilterOrder": 4,
+      "FilterType": "Butterworth"
+    }
+  },
+  "RecordingDuration": 30.001,
+  "RecordingType": "continuous"
+}
