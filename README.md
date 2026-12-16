@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001656-blue)](https://doi.org/10.82901/nemar.nm001656)
+
 # Surface EMG signals in very late-stage of Duchenne muscular dystrophy: a case study
 
 This is a raw BIDS-EMG conversion of the four deposited sEMG MAT recordings in Figshare collection version 1 (10.6084/m9.figshare.c.3866554.v1).
