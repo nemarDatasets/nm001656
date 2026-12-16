@@ -29,5 +29,6 @@
       "Description": "Numeric MAT vectors were converted to anonymized 24-bit BDF without filtering or resampling."
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001656"
 }
