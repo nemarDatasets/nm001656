@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Surface EMG signals in very late-stage of Duchenne muscular dystrophy: a case study",
+  "description": "Surface electromyography (sEMG) recordings from the biceps brachii and triceps brachii of a single individual in a very late stage of Duchenne muscular dystrophy, converted to BIDS-EMG. The dataset contains maximal and sub-maximal voluntary isometric contractions sampled at 1 kHz and stored as 24-bit BDF files. It originates from a case study on residual muscle function relevant to assistive technology.",
+  "methods_description": "Signals were recorded with a Delsys Bagnoli-16 amplifier (20-450 Hz bandwidth, gain 1000, 1 kHz sampling, 16-bit acquisition, online fourth-order Butterworth 20 Hz high-pass filter). Two channels (biceps and triceps) were recorded during maximal (MVIC) and sub-maximal (SVIC) voluntary isometric contractions. Source MAT vectors were converted to BDF without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Joan Lobo-Prat": {
       "orcid": "0000-0003-4197-1391"
@@ -10,6 +15,34 @@
     "Arno Stienen": {},
     "Imelda de Groot": {}
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "surface electromyography"
+    },
+    {
+      "term": "Muscular Dystrophy, Duchenne",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020388"
+    },
+    {
+      "term": "Isometric Contraction",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007537"
+    },
+    {
+      "term": "biceps brachii"
+    },
+    {
+      "term": "triceps brachii"
+    },
+    {
+      "term": "case study"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.c.3866554.v1",
@@ -32,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Surface EMG signals in very late-stage of Duchenne muscular dystrophy: a case study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "1.03 MB (5 files)"
   ],
@@ -48,36 +78,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset provides a BIDS-EMG conversion of surface electromyography recordings from a single participant in the very late stage of Duchenne muscular dystrophy. It contains two-channel recordings (biceps brachii and triceps brachii) sampled at 1 kHz during maximal and sub-maximal voluntary isometric contractions. The recordings come from a previously published case study and are stored as 24-bit BDF files.",
-  "methods_description": "Surface EMG was recorded with a Delsys Bagnoli-16 amplifier (bandwidth 20-450 Hz, gain 1000, 1 kHz sampling, 16-bit acquisition, online fourth-order Butterworth 20 Hz high-pass). Biceps and triceps brachii were recorded during maximal (MVIC) and sub-maximal (SVIC) voluntary isometric contractions. The deposited MAT vectors were converted to anonymized 24-bit BDF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Duchenne muscular dystrophy"
-    },
-    {
-      "term": "Muscular Dystrophy, Duchenne",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020388"
-    },
-    {
-      "term": "isometric contraction"
-    },
-    {
-      "term": "biceps brachii"
-    },
-    {
-      "term": "triceps brachii"
-    }
-  ],
-  "source_hash": "7e7ea1ba1cfb7980504fffea023a49aedcd4591452711acf1efc3c52870cc487"
+  "source_hash": "3693db87d6de6bb601aaa4d91243a36e92d440fbf039d5b57ea636e45f242b07"
 }
